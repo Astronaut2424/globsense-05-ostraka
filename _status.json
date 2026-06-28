@@ -1,0 +1,22 @@
+{
+  "id": "05-ostraka",
+  "name": "Ostraka",
+  "tagline": "where the prompt becomes the artifact",
+  "status": "built",
+  "needs_deploy": true,
+  "deployed": false,
+  "files": ["index.html", "_brief.md", "_status.json"],
+  "entry": "index.html",
+  "model": "claude-sonnet-4-6-thinking",
+  "built_at": "2026-04-14",
+  "aesthetic": "editorial-dark-gallery-with-white-wall",
+  "type": "fictional-platform",
+  "category": "gen-art-gallery-and-mint",
+  "sections": [
+    "hero-corridor",
+    "featured-tiles-with-process-trace",
+    "deep-dive-pollen-index",
+    "roster-gallery-wall-white",
+    "cta-split-collectors-artists"
+  ]
+}
